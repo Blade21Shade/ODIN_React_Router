@@ -1,8 +1,10 @@
 import { Link } from "react-router"
 
 export default function DefaultProfile() {
-    <div>
-        <p>I'm the Default profile!</p>
-        <Link to='/'>Home</Link>
-    </div>
+    return(
+        <div>
+            <p>I'm the Default profile!</p>
+            <Link to='/'>Home</Link>
+        </div>
+    )
 }
