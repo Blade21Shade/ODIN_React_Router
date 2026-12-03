@@ -3,7 +3,7 @@ import { createRoot } from 'react-dom/client'
 import { createBrowserRouter, RouterProvider} from 'react-router'
 
 // This import should change between outlet and dynamic based on what you are running
-import routes from './routes/routesOutlet'
+import routes from './routes/routesDynamicSegments'
 
 const router = createBrowserRouter(routes);
 
